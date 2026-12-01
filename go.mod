@@ -1,3 +1,3 @@
 module github.com/SENERGY-Platform/go-env-loader
 
-go 1.23
+go 1.27
